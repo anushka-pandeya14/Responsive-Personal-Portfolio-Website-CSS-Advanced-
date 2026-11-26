@@ -1,0 +1,24 @@
+
+# Responsive Web Design
+
+## Lab Title
+Creating a Responsive Website Using HTML and CSS.
+
+## Description
+This project demonstrates how to create a responsive webpage using HTML and CSS. The webpage adjusts its layout according to different screen sizes.
+
+## Steps to View Responsive Behavior
+1. Open index.html in a web browser.
+2. Press F12 to open Developer Tools.
+3. Click Toggle Device Toolbar.
+4. Test the webpage at different screen widths.
+
+## Breakpoints Tested
+Mobile: 480px
+Tablet: 768px
+Desktop: 1024px
+Large Desktop: 1440px
+
+## Technologies Used
+HTML5
+CSS3
